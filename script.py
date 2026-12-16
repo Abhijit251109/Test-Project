@@ -1,7 +1,7 @@
-# Placeholder Python script
+# Updated Python script
 
 def main():
-    print("Hello, world!")
+    print("Hello, OpenAI!")
 
 if __name__ == "__main__":
     main()
