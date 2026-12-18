@@ -1,7 +1,2 @@
-# Updated Python script
-
-def main():
-    print("Hello, OpenAI!")
-
-if __name__ == "__main__":
-    main()
+for i in range(1,10):
+  print i
